@@ -81,8 +81,10 @@ exclude = [
     "**/.venv",
     "**/env",
     "**/.env",
-    "**/__pychace__",
+    "**/__pycache__",
     "**/migrations",
+    "**/node_modules",
+    "**/.*"
 ]
 venv = ".venv"
 venvPath = "."
