@@ -7,9 +7,6 @@ authors = [{ name = "Pedro Paulo da Silva Dutra Pernes", email = "pedrodutra86@h
 requires-python = ">= 3.13"
 dependencies = []
 
-[project.scripts]
-project = "my_package.my_module:run_from_script"
-
 [project.optional-dependencies]
 dev = ["ruff", "pyright", "pytest", "pytest-xdist", "pytest-cov"]
 
@@ -68,6 +65,7 @@ ignore = ["T201", "COM812"]
 "tests/**/*.py" = ["ANN201", "S101"]
 
 [tool.ruff.format]
+preview = true
 quote-style = "double"
 indent-style = "space"
 line-ending = "lf"
