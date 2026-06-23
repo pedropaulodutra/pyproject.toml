@@ -17,7 +17,7 @@ dev = ["ruff", "pyright", "pytest", "pytest-xdist", "pytest-cov"]
 where = ["src"]
 
 [tool.ruff]
-line-lenght = 79
+line-length = 79
 target-version = "py313"
 fix = true
 show-fixes = true
