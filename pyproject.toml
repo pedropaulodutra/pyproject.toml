@@ -86,7 +86,7 @@ exclude = [
 ]
 venv = ".venv"
 venvPath = "."
-executionEnvironments = [{ root = "src" }]
+extraPaths = ["src"]
 
 [tool.pytest.ini_options]
 addopts = "-s --color=yes --tb=short"
